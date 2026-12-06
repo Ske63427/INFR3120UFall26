@@ -13,6 +13,7 @@
   <title>CampusFind | Lost & Found</title>
 
   <link rel="stylesheet" href="/stylesheets/style.css">
+  <link rel="stylesheet" href="/stylesheets/improvements.css">
 </head>
 
 <body>
@@ -35,6 +36,16 @@
         <a href="#browse">Browse Items</a>
         <a href="#about">About</a>
         <a href="#report" class="nav-button">Report an Item</a>
+
+        <!-- Display authentication navigation based on login status -->
+        <% if (typeof user !== 'undefined' && user) { %>
+          <form action="/logout" method="POST" class="logout-form">
+            <button type="submit" class="nav-button">Logout</button>
+          </form>
+        <% } else { %>
+          <a href="/login" class="nav-button">Login</a>
+        <% } %>
+
       </div>
 
     </nav>

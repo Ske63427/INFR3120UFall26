@@ -1,0 +1,118 @@
+
+/* CampusFind - Authentication Styles */
+
+/* Authentication page layout */
+.auth-section {
+    min-height: 75vh;
+    padding: 60px 24px;
+}
+
+/* Login and registration container */
+.auth-container {
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: white;
+    border: 1px solid #e1ebe5;
+    border-radius: 10px;
+}
+
+.auth-container h1 {
+    color: #174e43;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.auth-container p {
+    color: #60766e;
+    text-align: center;
+}
+
+/* Form styling */
+.auth-container .form-group {
+    border: none;
+    padding: 0;
+    margin: 0 0 18px;
+}
+
+.auth-container label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #172d27;
+}
+
+.auth-container .form-control {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c9dcd2;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #172d27;
+    background-color: #f6faf8;
+}
+
+.auth-container .form-control:focus {
+    outline: none;
+    border-color: #174e43;
+    background-color: white;
+}
+
+/* Authentication buttons */
+.auth-container .primary-button,
+.auth-container .secondary-button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    text-align: center;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.auth-container .primary-button {
+    border: none;
+}
+
+/* Login and registration links */
+.auth-container .auth-link {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.auth-link a {
+    color: #174e43;
+    font-weight: bold;
+}
+
+.auth-link a:hover {
+    text-decoration: underline;
+}
+
+/* Authentication error messages */
+.auth-message {
+    background-color: #fce8e8;
+    color: #a12626;
+    border: 1px solid #e8b4b4;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 20px 0;
+}
+
+/* Responsive styling */
+@media screen and (max-width: 480px) {
+    .auth-section {
+        padding: 35px 16px;
+    }
+
+    .auth-container {
+        padding: 24px;
+    }
+
+    .auth-container h1 {
+        font-size: 26px;
+    }
+}

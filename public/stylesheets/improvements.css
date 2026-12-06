@@ -1,0 +1,156 @@
+
+/* CampusFind - Part 2 UI Improvements */
+
+/* Logout navigation button */
+.logout-form {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.logout-form button {
+    border: none;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Lost and found item cards */
+.browse-window article {
+    background-color: #f6faf8;
+    border: 1px solid #e1ebe5;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.browse-window article:last-child {
+    margin-bottom: 0;
+}
+
+.browse-window article h3 {
+    color: #174e43;
+    font-size: 21px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.browse-window article p {
+    margin: 8px 0;
+    overflow-wrap: break-word;
+}
+
+/* Login required message */
+.browse-window .login-required {
+    font-size: 14px;
+    background-color: #e3f5eb;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.login-required a {
+    color: #174e43;
+    font-weight: bold;
+}
+
+.login-required a:hover {
+    text-decoration: underline;
+}
+
+/* Edit item controls */
+.browse-window details {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.browse-window summary {
+    display: inline-block;
+    background-color: #174e43;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.browse-window summary:hover {
+    background-color: #103a32;
+}
+
+/* Edit item form */
+.browse-window .report-form {
+    background-color: white;
+    border: 1px solid #e1ebe5;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.browse-window .report-form label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.browse-window .report-form input,
+.browse-window .report-form select,
+.browse-window .report-form textarea {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 1px solid #c9dcd2;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    background-color: #f6faf8;
+}
+
+.browse-window .report-form input:focus,
+.browse-window .report-form select:focus,
+.browse-window .report-form textarea:focus {
+    outline: none;
+    border-color: #174e43;
+    background-color: white;
+}
+
+/* Delete item button */
+.browse-window button[type="submit"] {
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    background-color: #a12626;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.browse-window button[type="submit"]:hover {
+    background-color: #801c1c;
+}
+
+/* Save changes button */
+.browse-window .report-form .primary-button {
+    background-color: #174e43;
+    font-weight: bold;
+}
+
+.browse-window .report-form .primary-button:hover {
+    background-color: #103a32;
+}
+
+/* Responsive styling */
+@media screen and (max-width: 768px) {
+    .logout-form {
+        margin: 6px;
+    }
+
+    .browse-window article {
+        padding: 16px;
+    }
+
+    .browse-window .report-form {
+        padding: 16px;
+    }
+}

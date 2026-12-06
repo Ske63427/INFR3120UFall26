@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusFind | Register</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <link rel="stylesheet" href="/stylesheets/auth.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="/" class="brand">
+                <img src="/images/logo.svg" alt="CampusFind Logo" class="brand-logo">
+                <span>CampusFind</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/#browse">Browse Items</a>
+                <a href="/#about">About</a>
+                <a href="/login" class="nav-button">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Registration section -->
+    <main class="auth-section">
+        <div class="auth-container">
+
+            <h1>Create an Account</h1>
+            <p>Join the CampusFind community.</p>
+
+            <!-- Display registration messages -->
+            <% if (typeof message !== 'undefined' && message.length > 0) { %>
+                <div class="auth-message">
+                    <%= message %>
+                </div>
+            <% } %>
+
+            <!-- Registration form based on Week 11 lecture template -->
+            <form method="post" autocomplete="off">
+
+                <fieldset class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text"
+                           class="form-control"
+                           name="username"
+                           id="username"
+                           placeholder="Enter your username"
+                           required autofocus>
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password"
+                           class="form-control"
+                           name="password"
+                           id="password"
+                           placeholder="Enter your password"
+                           required>
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email"
+                           class="form-control"
+                           name="email"
+                           id="email"
+                           placeholder="Enter your email"
+                           required>
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <label for="displayName">Display Name</label>
+                    <input type="text"
+                           class="form-control"
+                           name="displayName"
+                           id="displayName"
+                           placeholder="Enter your display name"
+                           required>
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <input type="submit" class="primary-button" value="Register">
+                    <a href="/" class="secondary-button">Cancel</a>
+                </fieldset>
+
+            </form>
+
+            <p class="auth-link">
+                Already have an account?
+                <a href="/login">Login Here</a>
+            </p>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 CampusFind | INFR 3120U Group Project</p>
+    </footer>
+
+</body>
+</html>

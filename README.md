@@ -8,9 +8,19 @@ CampusFind is a lost-and-found web app for students built with Node.js, Express,
 - Browse reported items
 - Submit a lost item report
 - Edit or delete reported items
-- Persistent storage with via Mongoose (MongoDB)
+- Persistent storage via Mongoose (MongoDB)
 
 ## Contributors
 Aidan Samaroo, @Ske63427, aidan.samaroo@ontariotechu.net\
 Farhan Hossain, @fhossain-dev, farhan.hossain@ontariotechu.net\
 Eitzaz Chaudhry, @eitzazchaudhry-ship-it, eitzaz.chaudhry@ontariotechu.net
+
+## Course Material References
+- INFR3120U Weeks 1-4: HTML5 and CSS3
+- INFR3120U Week 7: Routing and Express
+- INFR3120U Week 10: Complete CRUD Operations and Authentication
+- INFR3120U Week 11: Complete CRUD and Authentication
+- Instructor-provided Week 11 login.ejs and register.ejs templates
+
+## Code Sources
+The authentication pages were adapted from the instructor-provided Week 11 EJS templates. Existing HTML, CSS, EJS, and CRUD components from Project Part 1 were reused and extended.
