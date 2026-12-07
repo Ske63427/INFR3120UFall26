@@ -18,6 +18,7 @@ Eitzaz Chaudhry, @eitzazchaudhry-ship-it, eitzaz.chaudhry@ontariotechu.net
 ## Course Material References
 - INFR3120U Weeks 1-4: HTML5 and CSS3
 - INFR3120U Week 7: Routing and Express
+- INFR3120U Week 9: CRUD-1
 - INFR3120U Week 10: Complete CRUD Operations and Authentication
 - INFR3120U Week 11: Complete CRUD and Authentication
 - Instructor-provided Week 11 login.ejs and register.ejs templates
