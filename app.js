@@ -7,8 +7,6 @@ var logger = require('morgan');
 const mongoose = require('mongoose');
 let session = require('express-session');
 let passport = require('passport');
-let passportLocal = require('passport-local');
-let localStrategy = passportLocal.Strategy;
 let flash = require('connect-flash');
 
 mongoose.connect(process.env.MONGO_URI)
